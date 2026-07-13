@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  dysgraphia       0.94      0.94      0.94        18
+      normal       0.90      0.90      0.90        10
+
+    accuracy                           0.93        28
+   macro avg       0.92      0.92      0.92        28
+weighted avg       0.93      0.93      0.93        28
